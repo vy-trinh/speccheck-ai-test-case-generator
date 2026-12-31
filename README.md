@@ -3,6 +3,8 @@
 > **CS673 Software Engineering | Team 3 Project**
 >
 > SpecCheck is a web tool that helps software teams save time on testing. Instead of writing tests by hand, users upload product documents (PDFs or images), enter a user story, and the AI automatically generates accurate, structured test cases using RAG + GPT-4o.
+>
+> **Archive & Contributions Note (Vy Trinh):** This repository is a personal fork preserved from `BUMETCS673/cs673olsum26project-cs673olsum26team3` with full commit history crediting all Team 3 members. My contributions (19 non-merge commits) include dashboard and Figma UI integration, PDF/image OCR upload pipeline (`pdf-parse` + `Tesseract.js`), MongoDB Atlas setup, AI test-generation integration, prompt context and search logic improvements, security compatibility fixes, Docker setup, and documentation.
 
 ---
 
